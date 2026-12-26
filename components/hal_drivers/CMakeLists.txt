@@ -1,0 +1,10 @@
+idf_component_register(
+    SRCS
+        "Src/uart.cpp"
+    INCLUDE_DIRS
+        "Inc"
+    PRIV_REQUIRES
+        esp_driver_gpio
+    REQUIRES 
+        esp_driver_uart
+)

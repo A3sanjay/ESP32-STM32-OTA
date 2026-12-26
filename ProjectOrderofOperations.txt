@@ -1,0 +1,13 @@
+First goal of this project:
+OTA STM32 from PC with an LED blink binary
+Binary sent to ESP32 over Wifi which will flash the STM32 over UART
+
+Steps required for completion:
+1. Implement UART driver to send UART data over ESP32 UART port
+2. Implement FW flashing procedure for STM32 to flash LED blink binary over UART
+    Make FW flashing procedure robust (recovers gracefully), fast/efficient, and repeatable
+3. Develop Wifi reception to receive LED blink binary from PC over Wifi
+    TBD
+
+Second goal of this project:
+TBD

@@ -1,0 +1,12 @@
+idf_component_register(
+    SRCS
+        "Src/app_main.cpp"
+        "Src/crc16.cpp" 
+        "Src/flash_fsm.cpp"
+    INCLUDE_DIRS 
+        "Inc"
+    PRIV_REQUIRES
+    REQUIRES
+        hal_drivers
+        esp_driver_gpio
+)
